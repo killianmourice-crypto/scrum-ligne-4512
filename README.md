@@ -67,4 +67,4 @@ Objectif : le technicien seul sait réagir aux alertes du réducteur et du capte
 Product Owner : Killian. Scrum Master : Maxime.
 Points engagés : 7. Points terminés et acceptés : 7
 Reste du backlog : 40 points
-Amélioration retenue : …
+Amélioration retenue : avant de passer une carte dans À relire, on ouvre le fichier en mode Preview pour vérifier son chemin et son contenu.
