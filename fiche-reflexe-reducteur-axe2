@@ -1,1 +1,8 @@
 
+## Si le réducteur casse sans qu'aucune alerte ait sonné
+
+L'alerte ne sonne qu'après 3 h au-dessus de 4,5 mm/s : une casse brutale peut arriver avant.
+Dans ce cas, on consigne la cellule, on fait les contrôles 4 à 7 du tableau, et on appelle le responsable maintenance sans attendre.
+
+Fiche affichée à la cellule robotisée.
+Mise à jour après la panne de la semaine 5 : ajout du cas de la casse sans alerte (voir analyses/analyse-panne-reducteur-axe2.md).
