@@ -59,3 +59,12 @@ Les trois premières, choisies par Killian (Product Owner du sprint 1) :
 3. La fiche « capteur figé ». Le technicien ne sait pas ce que ça veut dire, et un capteur figé, c'est un équipement qui n'est plus surveillé sans que personne s'en rende compte.
 
 Les seuils de la broche et du convoyeur sont tout en bas. Les capteurs ne sont posés qu'en semaine 8, et il faut ensuite 3 semaines de mesures : cette story ne peut pas être finie avant la fin du sprint 3.
+
+
+## Sprint 1
+
+Objectif : le technicien seul sait réagir aux alertes du réducteur et du capteur figé, et chaque intervention clôturée dans la GMAO a une cause.
+Product Owner : Killian. Scrum Master : Maxime.
+Points engagés : 7. Points terminés et acceptés : 7
+Reste du backlog : 40 points
+Amélioration retenue : …
