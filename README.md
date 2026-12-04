@@ -68,3 +68,38 @@ Product Owner : Killian. Scrum Master : Maxime.
 Points engagés : 7. Points terminés et acceptés : 7
 Reste du backlog : 40 points
 Amélioration retenue : avant de passer une carte dans À relire, on ouvre le fichier en mode Preview pour vérifier son chemin et son contenu.
+
+
+
+
+## Sprint 2
+
+Objectif : le convoyeur a son contrôle préventif, et le directeur peut suivre chaque mois les heures d'arrêt de la ligne.
+Product Owner : Victor. Scrum Master : Alexandre.
+Points engagés : 6. Points terminés et acceptés : 6
+Reste du backlog : 34 points
+Demande pendant le sprint : aucune.
+L'amélioration du sprint 1 a-t-elle marché ? …
+Amélioration retenue : …
+
+## Burndown
+
+| Fin du sprint | Terminés et acceptés | Ajoutés | Restants | Ligne idéale |
+|---|---|---|---|---|
+| 0 (départ) | | | 47 | 47 |
+| 1 | 7 | 0 | 40 | 31 |
+| 2 | 6 | 0 | 34 | 16 |
+| 3 | | | | 0 |
+
+```mermaid
+xychart-beta
+    title "Burndown du projet (points restants)"
+    x-axis ["Départ", "Sprint 1", "Sprint 2", "Sprint 3"]
+    y-axis "Points restants" 0 --> 50
+    line [47, 40, 34]
+    line [47, 31, 16, 0]
+```
+
+Vélocité moyenne : (7 + 6) / 2 = 6,5 points par sprint.
+Prévision : 34 / 6,5 = 5,2, donc 6 sprints de plus au rythme actuel.
+La ligne idéale va de 47 points à 0 à la fin du sprint 3 : l'équipe est en retard sur cette ligne.
