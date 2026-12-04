@@ -1,1 +1,41 @@
+# Analyse de la panne du réducteur de l'axe 2
 
+Demande du responsable maintenance, message de ce matin 6 h 12 : « Réducteur de l'axe 2 : encore cassé cette nuit ».
+
+## Ce qui s'est passé
+
+Le réducteur de l'axe 2 de la cellule robotisée a cassé, encore une fois. La cellule charge le four, donc toute la ligne s'est arrêtée.
+Le technicien de l'après-midi était seul. Il a mis environ 3 heures à comprendre ce qui se passait avant de pouvoir intervenir.
+
+Ce qu'on ne sait pas encore, et qu'il faut demander au technicien :
+- l'heure exacte de la casse et l'heure du redémarrage ;
+- si une alerte de vibration avait sonné avant, et quand ;
+- ce qu'il a contrôlé pendant ces 3 heures ;
+- la cause trouvée.
+
+Un point à éclaircir : la ligne tourne de 5 h à 19 h, mais le message parle d'une casse « cette nuit ». Il faut savoir si la panne a eu lieu en fin de poste ou pendant une marche exceptionnelle.
+
+## Le temps perdu
+
+Au moins 3 heures de recherche, avant même la réparation. La durée totale de l'arrêt n'est pas encore connue.
+Pour comparer : sur les 12 derniers mois, le réducteur a causé 41 h d'arrêt en 6 pannes, soit presque 7 h par panne. C'est l'équipement qui arrête le plus la ligne.
+
+## Ce qui a manqué au technicien
+
+1. Il ne connaissait pas la fiche réflexe du réducteur. Elle existe depuis le sprint 1 (fiches/fiche-reflexe-reducteur-axe2.md), mais la formation n'est prévue qu'au sprint 3, et la fiche n'est pas affichée à la cellule.
+2. Il n'existe aucune procédure d'intervention pour le réducteur. La seule procédure écrite de la ligne concerne le ventilateur du four.
+3. Il n'avait pas d'historique utile : la plupart des pannes passées n'ont pas de cause dans la GMAO (15 demandes sur 24), donc impossible de savoir ce qui avait cassé les fois précédentes.
+4. L'alerte ne prévient pas forcément à temps. Elle ne sonne qu'après 3 heures au-dessus de 4,5 mm/s. Une casse brutale peut arriver avant. À vérifier dans les mesures de la nuit.
+
+## Ce qu'on change
+
+| Action | Qui | Quand |
+|---|---|---|
+| Afficher la fiche réflexe du réducteur à la cellule et la présenter en 15 min au technicien de l'après-midi | Équipe projet | Cette semaine |
+| Faire passer la procédure d'intervention du réducteur (carte 10) en tête du backlog | Product Owner | Planification du sprint 3 |
+| Saisir la cause de cette panne dans la GMAO avec la liste des causes | Technicien de l'après-midi | Dès lundi |
+| Regarder les mesures de vibration des heures avant la casse, pour savoir si l'alerte aurait pu sonner plus tôt | Équipe projet | Sprint 3 |
+
+## Ce qu'il reste à compléter
+
+Les heures, la durée d'arrêt totale et la cause, après échange avec le technicien de l'après-midi.
