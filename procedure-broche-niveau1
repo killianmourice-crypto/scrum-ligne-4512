@@ -1,1 +1,41 @@
+# Broche du centre d'usinage : intervention de premier niveau
 
+## À qui s'adresse cette procédure
+
+Au technicien seul, quand une alerte sonne sur la broche ou qu'elle fait un bruit anormal.
+Elle dit ce qu'on peut contrôler sans rien démonter, et où on s'arrête.
+La broche a causé 3 pannes et 27 h d'arrêt sur les 12 derniers mois.
+
+## Avant de commencer
+
+Arrêter le cycle, attendre l'arrêt complet de la broche, puis consigner le centre d'usinage : sectionneur ouvert et cadenassé, absence d'énergie vérifiée.
+
+## Les contrôles, sans démontage
+
+| N° | À contrôler | Temps | Normalement |
+|---|---|---|---|
+| 1 | Dans la GMAO, la vibration de la broche sur les dernières heures | 5 min | Si elle monte doucement, c'est plutôt de l'usure. Si elle saute d'un coup, plutôt un choc ou un outil |
+| 2 | L'outil et le porte-outil en place | 5 min | Outil pas cassé, pas de copeaux sur le cône |
+| 3 | Le niveau du groupe de lubrification | 5 min | Niveau entre mini et maxi |
+| 4 | Les fuites d'huile ou de liquide de coupe autour du nez de broche | 5 min | Pas de fuite |
+| 5 | Le soufflage d'air du cône, au changement d'outil | 5 min | L'air sort franchement |
+| 6 | Déconsignation, puis rotation à vide à basse vitesse | 5 min | Pas de bruit, pas de chauffe anormale au toucher du carter |
+
+Compter environ 30 minutes.
+
+## Ce qu'on ne fait jamais seul
+
+On ne démonte pas la broche, on ne touche pas aux roulements et on ne règle pas le bridage d'outil.
+Dans ces cas-là, on laisse la machine consignée et on appelle le responsable maintenance.
+
+## Quand appeler
+
+Tout de suite si :
+- la broche fait un bruit de roulement ou grince en rotation à vide ;
+- le carter chauffe nettement ;
+- il y a une fuite qu'on ne peut pas expliquer ;
+- la vibration reste au-dessus du seuil après les contrôles.
+
+## À remplir dans la GMAO
+
+Les contrôles faits, l'intervenant, la durée d'arrêt et la cause (voir gmao/liste-causes.md).
