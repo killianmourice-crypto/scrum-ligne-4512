@@ -103,3 +103,30 @@ xychart-beta
 Vélocité moyenne : (7 + 6) / 2 = 6,5 points par sprint.
 Prévision : 34 / 6,5 = 5,2, donc 6 sprints de plus au rythme actuel.
 La ligne idéale va de 47 points à 0 à la fin du sprint 3 : l'équipe est en retard sur cette ligne.
+
+# scrum-ligne-4512
+
+Dépôt de notre équipe pour le lot 2 de la maintenance 4.0 de la ligne 4512.
+Le cas est fictif (entreprise, personnes, chiffres inventés pour le cours), il n'y a rien de confidentiel ici.
+
+## Objectif du produit
+
+D'ici la fin du trimestre, faire baisser les arrêts imprévus de la ligne : les équipements critiques préviennent avant de casser, et le technicien seul sait quoi faire quand une alerte sonne.
+
+## L'équipe
+
+Killian, Maxime, Victor et Alexandre. Les rôles tournent à chaque sprint.
+
+| Sprint | Product Owner | Scrum Master | Développeurs |
+|---|---|---|---|
+| S1 | Killian | Maxime | Victor, Alexandre |
+| S2 | Victor | Alexandre | Killian, Maxime |
+| S3 | Maxime | Victor | Killian, Alexandre |
+
+## Calendrier
+
+| Sprint | Semaines | À savoir |
+|---|---|---|
+| S1 | 2 et 3 | |
+| S2 | 4 et 5 | |
+| S3 | 6 et 7 | Capteurs broche et convoyeur livrés en semaine 6 |
